@@ -10,7 +10,8 @@ Your yebo! profile is your very own account that lets you connect with all your 
 * Bio
 * Profile Picture
 * Educational History
-[Insert User Profile Image]
+
+![yebo! Profile](https://github.com/yebo-app/resources/blob/master/Graphics/yebo_profile.png)
 
 ### Name
 This is the name that was provided by the user when setting up their account.
