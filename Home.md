@@ -6,8 +6,8 @@ yebo! was created by five high-school seniors during the COVID-19 pandemic when 
 ## The Founders
 
 * Benjamin Holmes [insert link to yebo! profile]
-* Joydeep Mukherjee [insert link to yebo! profile]
-* Kavin M. Govindarajan [insert link to yebo! profile]
+* Joydeep Mukherjee : [Click here to view Joydeep's yebo profile!](https://yebo.pythonanywhere.com/u/2)
+* Kavin M. Govindarajan : [Click here to view Kavin's yebo profile!](https://yebo.pythonanywhere.com/u/1)
 * Manav Majumdar [insert link to yebo! profile]
 * Raviteja Aechan [insert link to yebo! profile]
 
